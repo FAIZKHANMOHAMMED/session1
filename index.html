@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food on Wheels - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🚚 Food on Wheels</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="location-updates.html" class="nav-link">Locations</a>
+                <a href="register.html" class="nav-link">Register</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Food on Wheels!</h1>
+                <p>Bringing delicious street food to your neighborhood, one location at a time!</p>
+                <div class="current-location">
+                    <h3>📍 Today's Location</h3>
+                    <p id="current-location-text">Loading...</p>
+                    <small id="location-time">Updated: --</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-dishes">
+            <div class="container">
+                <h2>Featured Dishes</h2>
+                <div class="dishes-grid">
+                    <div class="dish-card">
+                        <img src="/placeholder.svg?height=200&width=300" alt="Signature Burger">
+                        <div class="dish-info">
+                            <h3>Signature Burger</h3>
+                            <p>Our famous double patty burger with special sauce</p>
+                            <span class="price">$12.99</span>
+                        </div>
+                    </div>
+                    <div class="dish-card">
+                        <img src="/placeholder.svg?height=200&width=300" alt="Street Tacos">
+                        <div class="dish-info">
+                            <h3>Street Tacos</h3>
+                            <p>Authentic tacos with fresh ingredients and homemade salsa</p>
+                            <span class="price">$8.99</span>
+                        </div>
+                    </div>
+                    <div class="dish-card">
+                        <img src="/placeholder.svg?height=200&width=300" alt="Loaded Nachos">
+                        <div class="dish-info">
+                            <h3>Loaded Nachos</h3>
+                            <p>Crispy nachos topped with cheese, jalapeños, and sour cream</p>
+                            <span class="price">$9.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="container">
+                <h2>About Us</h2>
+                <p>Food on Wheels has been serving the community with fresh, delicious street food since 2020. We pride ourselves on using locally sourced ingredients and bringing restaurant-quality meals directly to your neighborhood!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>📞 (555) 123-FOOD</p>
+                    <p>📧 hello@foodonwheels.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <p>🐦 @FoodOnWheels</p>
+                    <p>📘 Food on Wheels</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Hours</h3>
+                    <p>Mon-Fri: 11AM - 8PM</p>
+                    <p>Sat-Sun: 12PM - 9PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Food on Wheels. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
