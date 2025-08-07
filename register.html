@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food on Wheels - Register</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🚚 Food on Wheels</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="location-updates.html" class="nav-link">Locations</a>
+                <a href="register.html" class="nav-link active">Register</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Stay Updated!</h1>
+                <p>Register to receive notifications about our daily locations and special offers.</p>
+            </div>
+        </section>
+
+        <section class="register-section">
+            <div class="container">
+                <div class="register-form-container">
+                    <form id="register-form" class="register-form">
+                        <h2>Sign Up for Updates</h2>
+                        
+                        <div class="form-group">
+                            <label for="full-name">Full Name *</label>
+                            <input type="text" id="full-name" name="fullName" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+                            <span class="error-message" id="phone-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preferences">Notification Preferences</label>
+                            <div class="checkbox-group">
+                                <label>
+                                    <input type="checkbox" name="notifications" value="location" checked>
+                                    <span class="checkmark"></span>
+                                    Daily location updates
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="notifications" value="specials">
+                                    <span class="checkmark"></span>
+                                    Special offers and promotions
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="notifications" value="menu">
+                                    <span class="checkmark"></span>
+                                    New menu items
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="favorite-food">Favorite Food Type (Optional)</label>
+                            <select id="favorite-food" name="favoriteFood">
+                                <option value="">Select your favorite...</option>
+                                <option value="burgers">Burgers & Sandwiches</option>
+                                <option value="tacos">Tacos & Mexican</option>
+                                <option value="sides">Sides & Snacks</option>
+                                <option value="beverages">Beverages</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <span class="checkmark"></span>
+                                I agree to receive updates and promotional messages from Food on Wheels *
+                            </label>
+                            <span class="error-message" id="terms-error"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Sign Me Up!</button>
+                    </form>
+
+                    <div id="success-message" class="success-message" style="display: none;">
+                        <h3>🎉 Registration Successful!</h3>
+                        <p>Thank you for signing up! You'll start receiving updates about our locations and special offers.</p>
+                    </div>
+                </div>
+
+                <div class="benefits-section">
+                    <h2>Why Register?</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">📍</div>
+                            <h3>Location Alerts</h3>
+                            <p>Get notified when we're in your neighborhood</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">🎁</div>
+                            <h3>Exclusive Offers</h3>
+                            <p>Receive special discounts and promotions</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">🍔</div>
+                            <h3>New Menu Items</h3>
+                            <p>Be the first to know about new dishes</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">📅</div>
+                            <h3>Holiday Schedule</h3>
+                            <p>Stay informed about our operating schedule</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>📞 (555) 123-FOOD</p>
+                    <p>📧 hello@foodonwheels.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <p>🐦 @FoodOnWheels</p>
+                    <p>📘 Food on Wheels</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Hours</h3>
+                    <p>Mon-Fri: 11AM - 8PM</p>
+                    <p>Sat-Sun: 12PM - 9PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Food on Wheels. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food on Wheels - Location Updates</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🚚 Food on Wheels</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="location-updates.html" class="nav-link active">Locations</a>
+                <a href="register.html" class="nav-link">Register</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Location Updates</h1>
+                <p>Find us around the city! Check our daily locations and holiday schedule.</p>
+            </div>
+        </section>
+
+        <section class="location-form-section">
+            <div class="container">
+                <div class="admin-panel">
+                    <h2>Owner Panel - Update Location</h2>
+                    <form id="location-form" class="location-form">
+                        <div class="form-group">
+                            <label for="location-date">Date:</label>
+                            <input type="date" id="location-date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="location-address">Location Address:</label>
+                            <div class="address-input-group">
+                                <input type="text" id="location-address" name="address" placeholder="e.g., 123 Main St, Downtown" required>
+                                <button type="button" id="get-location-btn" class="btn btn-secondary">📍 Get Current Location</button>
+                            </div>
+                        </div>
+                        <div class="form-group coordinates-group">
+                            <div class="coordinate-field">
+                                <label for="latitude">Latitude:</label>
+                                <input type="number" id="latitude" name="latitude" step="any" readonly>
+                            </div>
+                            <div class="coordinate-field">
+                                <label for="longitude">Longitude:</label>
+                                <input type="number" id="longitude" name="longitude" step="any" readonly>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="location-time">Operating Hours:</label>
+                            <input type="text" id="location-time" name="time" placeholder="e.g., 11:00 AM - 7:00 PM" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="location-notes">Special Notes:</label>
+                            <textarea id="location-notes" name="notes" placeholder="Any special information or holiday notice..."></textarea>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="is-holiday" name="holiday">
+                                <span class="checkmark"></span>
+                                Mark as Holiday (Truck not operating)
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Update Location</button>
+                        <div id="location-status" class="location-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="location-schedule">
+            <div class="container">
+                <h2>This Week's Schedule</h2>
+                <div id="schedule-container" class="schedule-grid">
+                    <!-- Schedule items will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section class="location-history">
+            <div class="container">
+                <h2>Recent Locations</h2>
+                <div id="location-history" class="location-list">
+                    <!-- Location history will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>📞 (555) 123-FOOD</p>
+                    <p>📧 hello@foodonwheels.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <p>🐦 @FoodOnWheels</p>
+                    <p>📘 Food on Wheels</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Hours</h3>
+                    <p>Mon-Fri: 11AM - 8PM</p>
+                    <p>Sat-Sun: 12PM - 9PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Food on Wheels. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
